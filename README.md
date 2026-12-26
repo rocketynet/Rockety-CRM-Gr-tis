@@ -13,17 +13,14 @@ Clientes, funil de vendas e follow-ups organizados num sistema só — **100% no
 ### Painel de controle
 Indicadores da operação, gráfico do funil por etapa, novos clientes por mês e os follow-ups do dia — com os atrasados destacados em vermelho, para nenhum cliente ser esquecido.
 
-![Painel do Rockety CRM](prints/dashboard.png)
 
 ### Funil de vendas
 Kanban com arrastar e soltar nas etapas **Novo lead → Contato → Proposta → Negociação → Fechado**, com valor somado por coluna e o botão de WhatsApp direto no cartão do cliente.
 
-![Funil de vendas do Rockety CRM](prints/funil.png)
 
 ### Ficha do cliente
 A história completa de cada cliente: contatos, etiquetas, observações e a **linha do tempo de interações** — ligação, WhatsApp, reunião, proposta enviada e notas, tudo registrado.
 
-![Ficha do cliente no Rockety CRM](prints/cliente.png)
 
 ---
 
